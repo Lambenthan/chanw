@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T05:12:18.988Z",
+  "fetchedAt": "2026-11-30T17:49:41.669Z",
   "items": [
     {
       "source": "openai",
@@ -9493,20 +9493,6 @@
       "originalTitle": "Introducing the Anthropic Cyber Mission",
       "score": 4,
       "cn": "Anthropic 宣布启动 Cyber Mission，一项专注于网络安全的专项计划。该计划旨在利用 AI 技术提升威胁检测、漏洞分析和防御响应能力，同时探索大模型在安全领域的负责任应用。Anthropic 希望通过这一举措，为企业和政府机构提供更可靠的网络安全解决方案，并推动 AI 安全研究的前沿发展。"
-    },
-    {
-      "source": "google-ai",
-      "sourceName": "Google AI",
-      "id": "22643d6fcb195220",
-      "title": "Google 推出 Playground 定制游戏平台",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/",
-      "summary": "Playground is a new experimental gaming platform that lets you create, play, and share custom games.",
-      "category": "其他",
-      "publishedAt": "2026-10-07T12:00:00.000Z",
-      "discoveredAt": "2026-10-09T12:18:15.608Z",
-      "originalTitle": "Introducing Playground: Create and play custom games",
-      "score": 3,
-      "cn": "Google 发布实验性游戏平台 Playground，用户可以在其中创建、游玩并分享自定义游戏。该平台面向普通玩家和创作者，降低制作游戏的门槛，同时借助 AI 辅助生成玩法与内容。目前 Playground 仍处于实验阶段，Google 希望借此探索 AI 与游戏创作结合的新方向，并逐步收集用户反馈以改进体验。"
     },
     {
       "source": "deepmind",
