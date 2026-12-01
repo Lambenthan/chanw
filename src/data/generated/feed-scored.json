@@ -1,6 +1,20 @@
 {
-  "fetchedAt": "2026-11-30T17:49:41.669Z",
+  "fetchedAt": "2026-12-01T08:08:05.849Z",
   "items": [
+    {
+      "source": "anthropic-research",
+      "sourceName": "Anthropic Research",
+      "id": "af863cb3b215d959",
+      "title": "Anthropic 发布多智能体系统模式与问题研究",
+      "url": "https://www.anthropic.com/research/multiagent-systems",
+      "summary": "",
+      "category": "Agent",
+      "publishedAt": "2026-11-30T19:21:01.801Z",
+      "discoveredAt": "2026-08-13T07:13:28.312Z",
+      "originalTitle": "Patterns and problems in emerging multiagent systems",
+      "score": 4,
+      "cn": "Anthropic 发布了一项关于多智能体系统的研究，系统梳理了当前多 agent 协作中出现的常见模式与潜在问题。研究指出，多个 LLM agent 在协同工作时会涌现出分工、协商、竞争等行为模式，但也面临通信开销、目标冲突和可靠性下降等挑战。这项工作为构建更稳健的多 agent 系统提供了分析框架和设计参考。"
+    },
     {
       "source": "openai",
       "sourceName": "OpenAI",
@@ -532,6 +546,20 @@
       "originalTitle": "Chatgpt For Academic Researchers",
       "score": 4,
       "cn": "OpenAI 面向学术研究群体推出了 ChatGPT for Academic Researchers，为该领域用户提供优化过的交互体验与功能。该版本可能整合了文献分析、论文写作辅助、数据解读等场景的特定能力，使研究人员能更高效地利用大模型进行日常工作。此举表明 OpenAI 正在进一步细分用户市场，针对特定专业领域提供定制化产品。"
+    },
+    {
+      "source": "nvidia",
+      "sourceName": "NVIDIA",
+      "id": "2d4cb7a285afb5eb",
+      "title": "NVIDIA 发布 AI 工厂白皮书：高效、耐久、可互换",
+      "url": "https://blogs.nvidia.com/blog/productive-durable-fungible-ai-factories/",
+      "summary": "",
+      "category": "其他",
+      "publishedAt": "2026-11-25T22:53:52.000Z",
+      "discoveredAt": "2026-10-08T22:40:03.465Z",
+      "originalTitle": "Productive Durable Fungible Ai Factories",
+      "score": 3,
+      "cn": "NVIDIA 发布 AI 工厂白皮书，提出高效、耐久、可互换三大设计原则。白皮书认为，AI 工厂应像传统工业设施一样，以标准化、模块化方式构建，从而降低部署成本、延长使用寿命，并支持算力资源的灵活调配。NVIDIA 同时给出了参考架构与实施建议，帮助企业在不同硬件组合下获得一致的 AI 算力体验。"
     },
     {
       "source": "openai",
@@ -3642,20 +3670,6 @@
       "cn": "OpenAI 发布报告，披露其针对恶意组织 Cyberav3ngers 滥用 AI 的打击行动。该组织利用生成式 AI 进行虚假信息传播和网络攻击，OpenAI 通过账号封禁、模型行为监控及跨平台协作等方式进行阻断。报告同时分享了检测恶意使用模式的技术细节，为行业提供参考。"
     },
     {
-      "source": "nvidia",
-      "sourceName": "NVIDIA",
-      "id": "2d4cb7a285afb5eb",
-      "title": "NVIDIA 发布 AI 工厂白皮书：高效、耐久、可互换",
-      "url": "https://blogs.nvidia.com/blog/productive-durable-fungible-ai-factories/",
-      "summary": "",
-      "category": "其他",
-      "publishedAt": "2026-11-10T19:09:07.000Z",
-      "discoveredAt": "2026-10-08T22:40:03.465Z",
-      "originalTitle": "Productive Durable Fungible Ai Factories",
-      "score": 3,
-      "cn": "NVIDIA 发布 AI 工厂白皮书，提出高效、耐久、可互换三大设计原则。白皮书认为，AI 工厂应像传统工业设施一样，以标准化、模块化方式构建，从而降低部署成本、延长使用寿命，并支持算力资源的灵活调配。NVIDIA 同时给出了参考架构与实施建议，帮助企业在不同硬件组合下获得一致的 AI 算力体验。"
-    },
-    {
       "source": "openai",
       "sourceName": "OpenAI",
       "id": "dbefd6e9006b72ec",
@@ -5824,20 +5838,6 @@
       "originalTitle": "Economic Index Survey Announcement",
       "score": 2,
       "cn": "Anthropic 发布了经济指数调查公告，旨在研究 AI 对劳动力市场和经济活动的影响。该调查通过收集用户与 Claude 的交互数据，分析 AI 在不同职业中的渗透程度和替代效应，为政策制定者和研究者提供参考。"
-    },
-    {
-      "source": "anthropic-research",
-      "sourceName": "Anthropic Research",
-      "id": "af863cb3b215d959",
-      "title": "Anthropic 发布多智能体系统模式与问题研究",
-      "url": "https://www.anthropic.com/research/multiagent-systems",
-      "summary": "",
-      "category": "Agent",
-      "publishedAt": "2026-10-23T20:56:21.000Z",
-      "discoveredAt": "2026-08-13T07:13:28.312Z",
-      "originalTitle": "Patterns and problems in emerging multiagent systems",
-      "score": 4,
-      "cn": "Anthropic 发布了一项关于多智能体系统的研究，系统梳理了当前多 agent 协作中出现的常见模式与潜在问题。研究指出，多个 LLM agent 在协同工作时会涌现出分工、协商、竞争等行为模式，但也面临通信开销、目标冲突和可靠性下降等挑战。这项工作为构建更稳健的多 agent 系统提供了分析框架和设计参考。"
     },
     {
       "source": "anthropic-research",
@@ -9031,20 +9031,6 @@
       "originalTitle": "Gemini 4 Argon: Built to solve your hardest problems",
       "score": 5,
       "cn": "DeepMind 正式推出 Gemini 4 Argon，定位为处理复杂推理与多模态任务的旗舰模型。该模型在数学、编程、科学推理等基准上取得显著提升，并强化了长上下文理解与工具调用能力。Argon 的发布标志着 Gemini 系列进入新阶段，旨在解决企业级和科研领域最棘手的难题。"
-    },
-    {
-      "source": "google-ai",
-      "sourceName": "Google AI",
-      "id": "c1e94fc831365c13",
-      "title": "Google 发布 Gemini 4 Argon 前沿模型",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
-      "summary": "We’re giving developers, enterprises, scientists, and consumers access to Gemini 4 Argon, our latest frontier model.",
-      "category": "大模型",
-      "publishedAt": "2026-10-13T16:00:00.000Z",
-      "discoveredAt": "2026-10-13T22:06:17.452Z",
-      "originalTitle": "Gemini 4 Argon: Built to solve your hardest problems",
-      "score": 5,
-      "cn": "Google 推出 Gemini 4 Argon，面向开发者、企业和研究人员开放。该模型是 Gemini 系列的最新版本，专注于处理复杂推理任务，在数学、科学和代码生成等场景中进行了针对性优化。"
     },
     {
       "source": "anthropic-news",
