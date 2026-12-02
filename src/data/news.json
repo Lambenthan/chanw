@@ -1,5 +1,117 @@
 [
 	{
+		"title": "Anthropic 发布 Claude Haiku 4.5",
+		"url": "https://www.anthropic.com/news/claude-haiku-4-5",
+		"source": "Anthropic News",
+		"date": "2026-12-02T03:00:59.138Z",
+		"group": "labs"
+	},
+	{
+		"title": "Anthropic 发布 Claude Opus 5",
+		"url": "https://www.anthropic.com/news/claude-opus-5",
+		"source": "Anthropic News",
+		"date": "2026-12-02T03:00:59.136Z",
+		"group": "labs"
+	},
+	{
+		"title": "Anthropic 推出 Claude for Life Sciences",
+		"url": "https://www.anthropic.com/news/claude-for-life-sciences",
+		"source": "Anthropic News",
+		"date": "2026-12-02T03:00:59.135Z",
+		"group": "labs"
+	},
+	{
+		"title": "Anthropic 推出 Claude Corps 服务",
+		"url": "https://www.anthropic.com/news/claude-corps",
+		"source": "Anthropic News",
+		"date": "2026-12-02T03:00:59.135Z",
+		"group": "labs"
+	},
+	{
+		"title": "Anthropic 发布 Claude Sonnet 4.5",
+		"url": "https://www.anthropic.com/news/claude-sonnet-4-5",
+		"source": "Anthropic News",
+		"date": "2026-12-02T03:00:59.132Z",
+		"group": "labs"
+	},
+	{
+		"title": "Anthropic 发布 Claude Sonnet 5",
+		"url": "https://www.anthropic.com/news/claude-sonnet-5",
+		"source": "Anthropic News",
+		"date": "2026-12-02T03:00:59.129Z",
+		"group": "labs"
+	},
+	{
+		"title": "Anthropic 推进 Claude 在金融服务领域的应用",
+		"url": "https://www.anthropic.com/news/advancing-claude-for-financial-services",
+		"source": "Anthropic News",
+		"date": "2026-12-02T03:00:59.128Z",
+		"group": "labs"
+	},
+	{
+		"title": "Anthropic 发布 Claude Opus 4.8",
+		"url": "https://www.anthropic.com/news/claude-opus-4-8",
+		"source": "Anthropic News",
+		"date": "2026-12-02T02:29:52.895Z",
+		"group": "labs"
+	},
+	{
+		"title": "Anthropic 与企业客户合作开发前沿安全防护",
+		"url": "https://www.anthropic.com/news/enterprise-frontier-safeguards",
+		"source": "Anthropic News",
+		"date": "2026-12-02T02:29:52.893Z",
+		"group": "labs"
+	},
+	{
+		"title": "Anthropic 发布 Claude Fable 5 和 Claude Mythos 5",
+		"url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+		"source": "Anthropic News",
+		"date": "2026-12-02T02:29:52.889Z",
+		"group": "labs"
+	},
+	{
+		"title": "Anthropic 推出 Claude for Nonprofits 公益计划",
+		"url": "https://www.anthropic.com/news/claude-for-nonprofits",
+		"source": "Anthropic News",
+		"date": "2026-12-02T02:29:52.888Z",
+		"group": "labs"
+	},
+	{
+		"title": "Anthropic 启动加拿大 AI 研究计划",
+		"url": "https://www.anthropic.com/news/canadian-ai-research",
+		"source": "Anthropic News",
+		"date": "2026-12-01T19:44:04.863Z",
+		"group": "labs"
+	},
+	{
+		"title": "Anthropic 发布教育工作者使用 Claude 报告",
+		"url": "https://www.anthropic.com/research/anthropic-education-report-how-educators-use-claude",
+		"source": "Anthropic Research",
+		"date": "2026-12-01T13:29:32.658Z",
+		"group": "labs"
+	},
+	{
+		"title": "Anthropic 发布 Impact Software Development 研究",
+		"url": "https://www.anthropic.com/research/impact-software-development",
+		"source": "Anthropic Research",
+		"date": "2026-12-01T13:29:02.900Z",
+		"group": "labs"
+	},
+	{
+		"title": "Anthropic 发布基于 Claude Sonnet 3.7 的经济指数洞察",
+		"url": "https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7",
+		"source": "Anthropic Research",
+		"date": "2026-12-01T13:28:23.563Z",
+		"group": "labs"
+	},
+	{
+		"title": "Anthropic 发布经济影响指数",
+		"url": "https://www.anthropic.com/research/the-anthropic-economic-index",
+		"source": "Anthropic Research",
+		"date": "2026-12-01T13:28:07.892Z",
+		"group": "labs"
+	},
+	{
 		"title": "Anthropic 发布多智能体系统模式与问题研究",
 		"url": "https://www.anthropic.com/research/multiagent-systems",
 		"source": "Anthropic Research",
@@ -32,34 +144,6 @@
 		"url": "https://www.anthropic.com/research/evaluating-ai-systems",
 		"source": "Anthropic Research",
 		"date": "2026-11-18T17:12:33.283Z",
-		"group": "labs"
-	},
-	{
-		"title": "Anthropic 发布基于 Claude Sonnet 3.7 的经济指数洞察",
-		"url": "https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7",
-		"source": "Anthropic Research",
-		"date": "2026-11-18T17:12:33.281Z",
-		"group": "labs"
-	},
-	{
-		"title": "Anthropic 发布经济影响指数",
-		"url": "https://www.anthropic.com/research/the-anthropic-economic-index",
-		"source": "Anthropic Research",
-		"date": "2026-11-18T17:12:33.280Z",
-		"group": "labs"
-	},
-	{
-		"title": "Anthropic 推进 Claude 在金融服务领域的应用",
-		"url": "https://www.anthropic.com/news/advancing-claude-for-financial-services",
-		"source": "Anthropic News",
-		"date": "2026-11-17T17:10:23.887Z",
-		"group": "labs"
-	},
-	{
-		"title": "Anthropic 启动加拿大 AI 研究计划",
-		"url": "https://www.anthropic.com/news/canadian-ai-research",
-		"source": "Anthropic News",
-		"date": "2026-11-16T20:50:34.490Z",
 		"group": "labs"
 	},
 	{
@@ -273,13 +357,6 @@
 		"group": "labs"
 	},
 	{
-		"title": "Anthropic 发布 Claude Sonnet 5",
-		"url": "https://www.anthropic.com/news/claude-sonnet-5",
-		"source": "Anthropic News",
-		"date": "2026-11-13T22:37:05.598Z",
-		"group": "labs"
-	},
-	{
 		"title": "Anthropic 发布 AI 网络防御者研究",
 		"url": "https://www.anthropic.com/research/building-ai-cyber-defenders",
 		"source": "Anthropic Research",
@@ -438,13 +515,6 @@
 		"url": "https://www.anthropic.com/research/enabling-independent-research",
 		"source": "Anthropic Research",
 		"date": "2026-11-13T17:02:43.426Z",
-		"group": "labs"
-	},
-	{
-		"title": "Anthropic 发布 Claude Fable 5 和 Claude Mythos 5",
-		"url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
-		"source": "Anthropic News",
-		"date": "2026-11-13T17:02:43.424Z",
 		"group": "labs"
 	},
 	{
@@ -651,13 +721,6 @@
 		"group": "labs"
 	},
 	{
-		"title": "Anthropic 发布 Impact Software Development 研究",
-		"url": "https://www.anthropic.com/research/impact-software-development",
-		"source": "Anthropic Research",
-		"date": "2026-10-23T20:56:28.000Z",
-		"group": "labs"
-	},
-	{
 		"title": "Anthropic 发布经济政策应对研究",
 		"url": "https://www.anthropic.com/research/economic-policy-responses",
 		"source": "Anthropic Research",
@@ -688,13 +751,6 @@
 	{
 		"title": "Anthropic 发布 Project Pilot 研究：AI 控制无人机",
 		"url": "https://www.anthropic.com/research/project-pilot",
-		"source": "Anthropic Research",
-		"date": "2026-10-23T20:56:26.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "Anthropic 发布教育工作者使用 Claude 报告",
-		"url": "https://www.anthropic.com/research/anthropic-education-report-how-educators-use-claude",
 		"source": "Anthropic Research",
 		"date": "2026-10-23T20:56:26.000Z",
 		"group": "labs"
@@ -788,13 +844,6 @@
 		"url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-laptops-software-updates/",
 		"source": "NVIDIA",
 		"date": "2026-10-21T21:59:34.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "Anthropic 与企业客户合作开发前沿安全防护",
-		"url": "https://www.anthropic.com/news/enterprise-frontier-safeguards",
-		"source": "Anthropic News",
-		"date": "2026-10-21T19:53:59.000Z",
 		"group": "labs"
 	},
 	{
@@ -931,13 +980,6 @@
 		"group": "labs"
 	},
 	{
-		"title": "Anthropic 推出 Claude for Nonprofits 公益计划",
-		"url": "https://www.anthropic.com/news/claude-for-nonprofits",
-		"source": "Anthropic News",
-		"date": "2026-10-19T23:05:45.000Z",
-		"group": "labs"
-	},
-	{
 		"title": "Anthropic 推出 AI for Science 计划",
 		"url": "https://www.anthropic.com/news/ai-for-science-program",
 		"source": "Anthropic News",
@@ -1054,13 +1096,6 @@
 		"url": "https://www.anthropic.com/news/claude-2-1",
 		"source": "Anthropic News",
 		"date": "2026-10-15T06:14:26.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "Anthropic 发布 Claude Sonnet 4.5",
-		"url": "https://www.anthropic.com/news/claude-sonnet-4-5",
-		"source": "Anthropic News",
-		"date": "2026-10-15T06:09:08.000Z",
 		"group": "labs"
 	},
 	{
@@ -1456,13 +1491,6 @@
 		"group": "labs"
 	},
 	{
-		"title": "Anthropic 推出 Claude for Life Sciences",
-		"url": "https://www.anthropic.com/news/claude-for-life-sciences",
-		"source": "Anthropic News",
-		"date": "2026-10-14T16:13:45.000Z",
-		"group": "labs"
-	},
-	{
 		"title": "Anthropic 发布提示工程商业绩效指南",
 		"url": "https://www.anthropic.com/news/prompt-engineering-for-business-performance",
 		"source": "Anthropic News",
@@ -1491,13 +1519,6 @@
 		"group": "labs"
 	},
 	{
-		"title": "Anthropic 推出 Claude Corps 服务",
-		"url": "https://www.anthropic.com/news/claude-corps",
-		"source": "Anthropic News",
-		"date": "2026-10-14T05:13:15.000Z",
-		"group": "labs"
-	},
-	{
 		"title": "Anthropic 推出生命科学验证计划",
 		"url": "https://www.anthropic.com/news/life-sciences-verification-program",
 		"source": "Anthropic News",
@@ -1523,13 +1544,6 @@
 		"url": "https://www.anthropic.com/news/anthropic-economic-index-connector",
 		"source": "Anthropic News",
 		"date": "2026-10-14T04:55:48.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "Anthropic 发布 Claude Opus 5",
-		"url": "https://www.anthropic.com/news/claude-opus-5",
-		"source": "Anthropic News",
-		"date": "2026-10-14T04:55:11.000Z",
 		"group": "labs"
 	},
 	{
@@ -2146,20 +2160,6 @@
 		"url": "https://www.anthropic.com/news/claude-pro",
 		"source": "Anthropic News",
 		"date": "2026-09-29T21:51:43.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "Anthropic 发布 Claude Opus 4.8",
-		"url": "https://www.anthropic.com/news/claude-opus-4-8",
-		"source": "Anthropic News",
-		"date": "2026-09-28T21:52:59.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "Anthropic 发布 Claude Haiku 4.5",
-		"url": "https://www.anthropic.com/news/claude-haiku-4-5",
-		"source": "Anthropic News",
-		"date": "2026-09-28T21:52:59.000Z",
 		"group": "labs"
 	},
 	{
@@ -2881,13 +2881,6 @@
 		"url": "https://blogs.nvidia.com/blog/local-ai-ifa-next-gen-agents-nv-pair-rtx-spark/",
 		"source": "NVIDIA",
 		"date": "2026-09-04T19:51:11.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "DeepMind 发布 WeatherNext 3 全球天气 AI 模型",
-		"url": "https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model/",
-		"source": "DeepMind",
-		"date": "2026-09-03T00:00:00.000Z",
 		"group": "labs"
 	}
 ]
