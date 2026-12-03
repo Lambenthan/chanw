@@ -1,5 +1,19 @@
 [
 	{
+		"title": "Anthropic 重新部署 Fable 5 并联合提出越狱评分框架",
+		"url": "https://www.anthropic.com/news/redeploying-fable-5",
+		"source": "Anthropic News",
+		"date": "2026-12-02T13:54:59.950Z",
+		"group": "labs"
+	},
+	{
+		"title": "Anthropic 公布 Fable 5 网络安全防护与越狱框架细节",
+		"url": "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework",
+		"source": "Anthropic News",
+		"date": "2026-12-02T13:54:20.757Z",
+		"group": "labs"
+	},
+	{
 		"title": "Anthropic 发布 Claude Haiku 4.5",
 		"url": "https://www.anthropic.com/news/claude-haiku-4-5",
 		"source": "Anthropic News",
@@ -1138,20 +1152,6 @@
 		"url": "https://www.anthropic.com/news/claude-code-security",
 		"source": "Anthropic News",
 		"date": "2026-10-14T23:57:30.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "Anthropic 公布 Fable 5 网络安全防护与越狱框架细节",
-		"url": "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework",
-		"source": "Anthropic News",
-		"date": "2026-10-14T22:28:28.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "Anthropic 重新部署 Fable 5 并联合提出越狱评分框架",
-		"url": "https://www.anthropic.com/news/redeploying-fable-5",
-		"source": "Anthropic News",
-		"date": "2026-10-14T22:26:11.000Z",
 		"group": "labs"
 	},
 	{
@@ -2832,13 +2832,6 @@
 		"url": "https://blogs.nvidia.com/blog/sony-ai-dgx-superpod/",
 		"source": "NVIDIA",
 		"date": "2026-09-15T06:48:49.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "DeepMind 发布 Gemini 3.8 Live 和 3.8 Live Extended Thinking",
-		"url": "https://deepmind.google/blog/introducing-gemini-3-8-live-and-3-8-live-extended-thinking/",
-		"source": "DeepMind",
-		"date": "2026-09-15T00:00:00.000Z",
 		"group": "labs"
 	},
 	{
