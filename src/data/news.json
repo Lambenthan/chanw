@@ -1,5 +1,12 @@
 [
 	{
+		"title": "Anthropic 发布 Claude Science AI Workbench",
+		"url": "https://www.anthropic.com/news/claude-science-ai-workbench",
+		"source": "Anthropic News",
+		"date": "2026-12-03T23:47:46.030Z",
+		"group": "labs"
+	},
+	{
 		"title": "Anthropic 重新部署 Fable 5 并联合提出越狱评分框架",
 		"url": "https://www.anthropic.com/news/redeploying-fable-5",
 		"source": "Anthropic News",
@@ -1526,13 +1533,6 @@
 		"group": "labs"
 	},
 	{
-		"title": "Anthropic 发布 Claude Science AI Workbench",
-		"url": "https://www.anthropic.com/news/claude-science-ai-workbench",
-		"source": "Anthropic News",
-		"date": "2026-10-14T05:05:27.000Z",
-		"group": "labs"
-	},
-	{
 		"title": "Anthropic 推出 Claude 使用反思功能",
 		"url": "https://www.anthropic.com/news/reflect-with-claude",
 		"source": "Anthropic News",
@@ -2867,13 +2867,6 @@
 		"url": "https://openai.com/index/navier-stokes-solution/",
 		"source": "OpenAI",
 		"date": "2026-09-06T09:00:00.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 发布 NV Pair 与 RTX Spark 本地 AI Agent 方案",
-		"url": "https://blogs.nvidia.com/blog/local-ai-ifa-next-gen-agents-nv-pair-rtx-spark/",
-		"source": "NVIDIA",
-		"date": "2026-09-04T19:51:11.000Z",
 		"group": "labs"
 	}
 ]
