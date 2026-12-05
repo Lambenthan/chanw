@@ -2889,12 +2889,5 @@
 		"source": "OpenAI",
 		"date": "2026-09-08T10:00:00.000Z",
 		"group": "labs"
-	},
-	{
-		"title": "OpenAI 提出 Navier-Stokes 方程解",
-		"url": "https://openai.com/index/navier-stokes-solution/",
-		"source": "OpenAI",
-		"date": "2026-09-06T09:00:00.000Z",
-		"group": "labs"
 	}
 ]
