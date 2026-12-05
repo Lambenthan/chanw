@@ -1,5 +1,33 @@
 [
 	{
+		"title": "NVIDIA 在 AWS re:Invent 展示 AI、机器人与量子软件方案",
+		"url": "https://blogs.nvidia.com/blog/aws-reinvent-ai-robotics-quantum-software/",
+		"source": "NVIDIA",
+		"date": "2026-12-04T23:14:50.000Z",
+		"group": "labs"
+	},
+	{
+		"title": "NVIDIA 加速印度 AI 应用推广",
+		"url": "https://blogs.nvidia.com/blog/accelerating-india-ai-adoption/",
+		"source": "NVIDIA",
+		"date": "2026-12-04T23:12:20.000Z",
+		"group": "labs"
+	},
+	{
+		"title": "NVIDIA 发布印度医疗领域印地语大模型",
+		"url": "https://blogs.nvidia.com/blog/india-healthcare-hindi-llm/",
+		"source": "NVIDIA",
+		"date": "2026-12-04T23:11:12.000Z",
+		"group": "labs"
+	},
+	{
+		"title": "NVIDIA 发布 Nemotron 4 合成数据生成模型",
+		"url": "https://blogs.nvidia.com/blog/nemotron-4-synthetic-data-generation-llm-training/",
+		"source": "NVIDIA",
+		"date": "2026-12-04T23:05:13.000Z",
+		"group": "labs"
+	},
+	{
 		"title": "Anthropic 发布 Claude Science AI Workbench",
 		"url": "https://www.anthropic.com/news/claude-science-ai-workbench",
 		"source": "Anthropic News",
