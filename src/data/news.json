@@ -2875,19 +2875,5 @@
 		"source": "NVIDIA",
 		"date": "2026-09-10T17:21:38.000Z",
 		"group": "labs"
-	},
-	{
-		"title": "DeepMind 发布 AlphaGenome Atlas 人类基因组 DNA 变异预测图谱",
-		"url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
-		"source": "DeepMind",
-		"date": "2026-09-08T14:00:15.406Z",
-		"group": "labs"
-	},
-	{
-		"title": "OpenAI 发布 Mentalhealthbench 心理健康评测基准",
-		"url": "https://openai.com/index/introducing-mentalhealthbench/",
-		"source": "OpenAI",
-		"date": "2026-09-08T10:00:00.000Z",
-		"group": "labs"
 	}
 ]
