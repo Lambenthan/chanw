@@ -2632,13 +2632,6 @@
 		"group": "labs"
 	},
 	{
-		"title": "DeepMind 发布 Gemini 3.8 文本转语音模型",
-		"url": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/",
-		"source": "DeepMind",
-		"date": "2026-09-23T00:00:00.000Z",
-		"group": "labs"
-	},
-	{
 		"title": "OpenAI 发布 GPT-6 Sol 和 Luna",
 		"url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
 		"source": "OpenAI",

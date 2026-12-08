@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T05:55:17.222Z",
+  "fetchedAt": "2026-12-08T17:28:23.374Z",
   "items": [
     {
       "source": "openai",
@@ -11480,20 +11480,6 @@
       "originalTitle": "Advancing Private AI Compute with secure, server-side memory",
       "score": 3,
       "cn": "DeepMind 为 Private AI Compute 增加服务端私有内存，使个人 AI 能在不暴露原始数据的前提下使用持久化记忆。该功能将敏感信息加密后保存在服务器端，由专用环境处理，用户可控制访问权限。这延续了 DeepMind 在设备端与云端之间平衡隐私与智能的思路，为需要跨设备同步记忆的助手类应用提供了更灵活的基础设施。"
-    },
-    {
-      "source": "deepmind",
-      "sourceName": "DeepMind",
-      "id": "be2314c62992cc2b",
-      "title": "DeepMind 发布 Gemini 3.8 文本转语音模型",
-      "url": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/",
-      "summary": "",
-      "category": "TTS",
-      "publishedAt": "2026-09-23T15:25:14.000Z",
-      "discoveredAt": "2026-09-29T11:49:22.577Z",
-      "originalTitle": "Gemini 3.8 text-to-speech says hello",
-      "score": 5,
-      "cn": "DeepMind 推出 Gemini 3.8 文本转语音模型，将 Gemini 系列的语言理解能力延伸到语音合成领域。该模型能够生成自然流畅、富有表现力的语音输出，支持多种音色和语调控制，为对话式 AI、有声内容创作和无障碍应用提供了新的技术基础。Gemini 3.8 TTS 的发布标志着多模态能力在语音方向上的重要扩展。"
     },
     {
       "source": "nvidia",
