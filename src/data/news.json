@@ -196,6 +196,13 @@
 		"group": "labs"
 	},
 	{
+		"title": "Barclays 大规模采用 Claude 升级运营与客户体验",
+		"url": "https://www.anthropic.com/news/barclays-scales-claude",
+		"source": "Anthropic News",
+		"date": "2026-11-16T20:46:07.417Z",
+		"group": "labs"
+	},
+	{
 		"title": "Anthropic 发布智能合约研究",
 		"url": "https://www.anthropic.com/research/smart-contracts",
 		"source": "Anthropic Research",
@@ -2128,13 +2135,6 @@
 		"group": "labs"
 	},
 	{
-		"title": "Barclays 大规模采用 Claude 升级运营与客户体验",
-		"url": "https://www.anthropic.com/news/barclays-scales-claude",
-		"source": "Anthropic News",
-		"date": "2026-10-01T00:00:00.000Z",
-		"group": "labs"
-	},
-	{
 		"title": "Coreweave 推出 Agentic AI 平台 Vera Rubin",
 		"url": "https://blogs.nvidia.com/blog/coreweave-agentic-ai-vera-rubin/",
 		"source": "NVIDIA",
@@ -2615,13 +2615,6 @@
 		"url": "https://www.anthropic.com/news/opening-our-tokyo-office",
 		"source": "Anthropic News",
 		"date": "2026-09-28T03:21:25.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "DeepMind 发布 Gemini 3.8 Live 与 Live Avatar",
-		"url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/",
-		"source": "DeepMind",
-		"date": "2026-09-24T00:00:00.000Z",
 		"group": "labs"
 	},
 	{
