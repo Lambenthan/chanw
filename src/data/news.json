@@ -1,5 +1,12 @@
 [
 	{
+		"title": "Anthropic 发布模型硬件标准 MHS 研究预览",
+		"url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
+		"source": "Anthropic News",
+		"date": "2026-12-11T14:50:25.779Z",
+		"group": "labs"
+	},
+	{
 		"title": "NVIDIA 在 AWS re:Invent 展示 AI、机器人与量子软件方案",
 		"url": "https://blogs.nvidia.com/blog/aws-reinvent-ai-robotics-quantum-software/",
 		"source": "NVIDIA",
@@ -1642,13 +1649,6 @@
 		"url": "https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training",
 		"source": "Anthropic Research",
 		"date": "2026-10-13T17:54:40.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "Anthropic 发布模型硬件标准 MHS 研究预览",
-		"url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
-		"source": "Anthropic News",
-		"date": "2026-10-13T01:56:42.000Z",
 		"group": "labs"
 	},
 	{
