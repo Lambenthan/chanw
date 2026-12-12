@@ -1,6 +1,20 @@
 {
-  "fetchedAt": "2026-12-12T04:48:53.985Z",
+  "fetchedAt": "2026-12-12T21:17:56.404Z",
   "items": [
+    {
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "id": "6e2c593ea404da1b",
+      "title": "OpenAI 分享 AI 在数学领域的进展",
+      "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+      "summary": "",
+      "category": "大模型",
+      "publishedAt": "2026-12-12T06:08:55.518Z",
+      "discoveredAt": "2026-10-07T03:22:28.686Z",
+      "originalTitle": "Sharing Ai Progress In Mathematics",
+      "score": 4,
+      "cn": "OpenAI 发布了一篇关于数学能力进展的官方分享，展示了其模型在数学推理、证明与问题求解上的最新突破。文中提到的新方法或评测结果，或将为后续模型迭代提供方向。对于关注 AI 数学能力的开发者与研究者，这是一份值得研读的进展报告。"
+    },
     {
       "source": "openai",
       "sourceName": "OpenAI",
@@ -14,20 +28,6 @@
       "originalTitle": "Deep Research System Card",
       "score": 4,
       "cn": "OpenAI 发布了 Deep Research 系统卡，详细说明了该深度研究功能的技术实现、能力边界与安全机制。系统卡披露了模型在复杂多步推理、长上下文处理以及自主搜索与信息整合方面的设计细节，同时列出了已知的局限性，如对实时数据的依赖和幻觉风险。这份文档为开发者与研究者提供了理解 Deep Research 行为特征与安全防护的参考依据。"
-    },
-    {
-      "source": "openai",
-      "sourceName": "OpenAI",
-      "id": "6e2c593ea404da1b",
-      "title": "OpenAI 分享 AI 在数学领域的进展",
-      "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
-      "summary": "",
-      "category": "大模型",
-      "publishedAt": "2026-12-11T22:40:44.745Z",
-      "discoveredAt": "2026-10-07T03:22:28.686Z",
-      "originalTitle": "Sharing Ai Progress In Mathematics",
-      "score": 4,
-      "cn": "OpenAI 发布了一篇关于数学能力进展的官方分享，展示了其模型在数学推理、证明与问题求解上的最新突破。文中提到的新方法或评测结果，或将为后续模型迭代提供方向。对于关注 AI 数学能力的开发者与研究者，这是一份值得研读的进展报告。"
     },
     {
       "source": "openai",
