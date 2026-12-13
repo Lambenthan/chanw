@@ -1,6 +1,20 @@
 {
-  "fetchedAt": "2026-12-12T21:17:56.404Z",
+  "fetchedAt": "2026-12-13T10:52:06.267Z",
   "items": [
+    {
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "id": "5b57e497bda46309",
+      "title": "OpenAI 发布 GPT-5.2",
+      "url": "https://openai.com/index/introducing-gpt-5-2/",
+      "summary": "",
+      "category": "大模型",
+      "publishedAt": "2026-12-13T09:42:42.670Z",
+      "discoveredAt": "2026-05-17T15:40:00.238Z",
+      "originalTitle": "Introducing Gpt 5 2",
+      "score": 5,
+      "cn": "OpenAI 正式发布新一代模型 GPT-5.2，在语言理解、推理能力和多模态处理上均有显著提升。据介绍，新版本支持更长的上下文窗口，在复杂任务和代码生成方面表现更稳，同时优化了推理效率与对齐安全性。开发者可通过 API 和 ChatGPT 直接体验，这是 GPT 系列自去年以来最大幅度的更新。"
+    },
     {
       "source": "openai",
       "sourceName": "OpenAI",
@@ -9,7 +23,7 @@
       "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
       "summary": "",
       "category": "大模型",
-      "publishedAt": "2026-12-12T06:08:55.518Z",
+      "publishedAt": "2026-12-13T08:22:48.596Z",
       "discoveredAt": "2026-10-07T03:22:28.686Z",
       "originalTitle": "Sharing Ai Progress In Mathematics",
       "score": 4,
@@ -2954,20 +2968,6 @@
       "originalTitle": "More details on Fable 5’s cyber safeguards and our jailbreak framework",
       "score": 4,
       "cn": "Anthropic 发布了 Fable 5 的安全防护机制与越狱测试框架的详细说明。该框架旨在系统性地评估和防御针对大语言模型的越狱攻击，为模型部署提供更可靠的安全基线。Anthropic 同时公开了相关测试方法与防护策略，帮助开发者理解模型在对抗性输入下的行为边界。"
-    },
-    {
-      "source": "openai",
-      "sourceName": "OpenAI",
-      "id": "5b57e497bda46309",
-      "title": "OpenAI 发布 GPT-5.2",
-      "url": "https://openai.com/index/introducing-gpt-5-2/",
-      "summary": "",
-      "category": "大模型",
-      "publishedAt": "2026-12-02T04:07:44.714Z",
-      "discoveredAt": "2026-05-17T15:40:00.238Z",
-      "originalTitle": "Introducing Gpt 5 2",
-      "score": 5,
-      "cn": "OpenAI 正式发布新一代模型 GPT-5.2，在语言理解、推理能力和多模态处理上均有显著提升。据介绍，新版本支持更长的上下文窗口，在复杂任务和代码生成方面表现更稳，同时优化了推理效率与对齐安全性。开发者可通过 API 和 ChatGPT 直接体验，这是 GPT 系列自去年以来最大幅度的更新。"
     },
     {
       "source": "anthropic-news",
