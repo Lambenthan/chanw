@@ -1,6 +1,20 @@
 {
-  "fetchedAt": "2026-12-13T10:52:06.267Z",
+  "fetchedAt": "2026-12-14T02:56:53.390Z",
   "items": [
+    {
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "id": "6e2c593ea404da1b",
+      "title": "OpenAI 分享 AI 在数学领域的进展",
+      "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+      "summary": "",
+      "category": "大模型",
+      "publishedAt": "2026-12-13T21:02:14.081Z",
+      "discoveredAt": "2026-10-07T03:22:28.686Z",
+      "originalTitle": "Sharing Ai Progress In Mathematics",
+      "score": 4,
+      "cn": "OpenAI 发布了一篇关于数学能力进展的官方分享，展示了其模型在数学推理、证明与问题求解上的最新突破。文中提到的新方法或评测结果，或将为后续模型迭代提供方向。对于关注 AI 数学能力的开发者与研究者，这是一份值得研读的进展报告。"
+    },
     {
       "source": "openai",
       "sourceName": "OpenAI",
@@ -14,20 +28,6 @@
       "originalTitle": "Introducing Gpt 5 2",
       "score": 5,
       "cn": "OpenAI 正式发布新一代模型 GPT-5.2，在语言理解、推理能力和多模态处理上均有显著提升。据介绍，新版本支持更长的上下文窗口，在复杂任务和代码生成方面表现更稳，同时优化了推理效率与对齐安全性。开发者可通过 API 和 ChatGPT 直接体验，这是 GPT 系列自去年以来最大幅度的更新。"
-    },
-    {
-      "source": "openai",
-      "sourceName": "OpenAI",
-      "id": "6e2c593ea404da1b",
-      "title": "OpenAI 分享 AI 在数学领域的进展",
-      "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
-      "summary": "",
-      "category": "大模型",
-      "publishedAt": "2026-12-13T08:22:48.596Z",
-      "discoveredAt": "2026-10-07T03:22:28.686Z",
-      "originalTitle": "Sharing Ai Progress In Mathematics",
-      "score": 4,
-      "cn": "OpenAI 发布了一篇关于数学能力进展的官方分享，展示了其模型在数学推理、证明与问题求解上的最新突破。文中提到的新方法或评测结果，或将为后续模型迭代提供方向。对于关注 AI 数学能力的开发者与研究者，这是一份值得研读的进展报告。"
     },
     {
       "source": "openai",
