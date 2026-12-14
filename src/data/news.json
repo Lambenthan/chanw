@@ -3,7 +3,49 @@
 		"title": "Anthropic 发布模型硬件标准 MHS 研究预览",
 		"url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
 		"source": "Anthropic News",
-		"date": "2026-12-11T14:50:25.779Z",
+		"date": "2026-12-14T23:39:09.531Z",
+		"group": "labs"
+	},
+	{
+		"title": "NVIDIA 加速印度 AI 应用推广",
+		"url": "https://blogs.nvidia.com/blog/accelerating-india-ai-adoption/",
+		"source": "NVIDIA",
+		"date": "2026-12-14T19:43:23.000Z",
+		"group": "labs"
+	},
+	{
+		"title": "NVIDIA 将 Isaac Sim 机器人仿真平台部署到 AWS",
+		"url": "https://blogs.nvidia.com/blog/physical-ai-robotics-isaac-sim-aws/",
+		"source": "NVIDIA",
+		"date": "2026-12-14T19:43:20.000Z",
+		"group": "labs"
+	},
+	{
+		"title": "NVIDIA 用 Omniverse 数字孪生助力台湾制造商落地物理 AI",
+		"url": "https://blogs.nvidia.com/blog/omniverse-digital-twins-taiwan-manufacturers-physical-ai/",
+		"source": "NVIDIA",
+		"date": "2026-12-14T19:43:19.000Z",
+		"group": "labs"
+	},
+	{
+		"title": "NVIDIA 发布加速计算与网络超算 AI 更新",
+		"url": "https://blogs.nvidia.com/blog/accelerated-computing-networking-supercomputing-ai/",
+		"source": "NVIDIA",
+		"date": "2026-12-14T19:43:18.000Z",
+		"group": "labs"
+	},
+	{
+		"title": "NVIDIA 更新 AI Decoded 与 SIGGRAPH Chat RTX 功能",
+		"url": "https://blogs.nvidia.com/blog/ai-decoded-siggraph-chat-rtx-update/",
+		"source": "NVIDIA",
+		"date": "2026-12-14T19:36:00.000Z",
+		"group": "labs"
+	},
+	{
+		"title": "NVIDIA 发布面向开发者的 AI Agent 仿真前沿平台",
+		"url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+		"source": "NVIDIA",
+		"date": "2026-12-10T17:00:35.000Z",
 		"group": "labs"
 	},
 	{
@@ -11,13 +53,6 @@
 		"url": "https://blogs.nvidia.com/blog/aws-reinvent-ai-robotics-quantum-software/",
 		"source": "NVIDIA",
 		"date": "2026-12-04T23:14:50.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 加速印度 AI 应用推广",
-		"url": "https://blogs.nvidia.com/blog/accelerating-india-ai-adoption/",
-		"source": "NVIDIA",
-		"date": "2026-12-04T23:12:20.000Z",
 		"group": "labs"
 	},
 	{
@@ -179,13 +214,6 @@
 		"url": "https://blogs.nvidia.com/blog/productive-durable-fungible-ai-factories/",
 		"source": "NVIDIA",
 		"date": "2026-11-25T22:53:52.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 发布面向开发者的 AI Agent 仿真前沿平台",
-		"url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-		"source": "NVIDIA",
-		"date": "2026-11-19T22:46:27.000Z",
 		"group": "labs"
 	},
 	{
@@ -2804,48 +2832,6 @@
 		"url": "https://blogs.nvidia.com/blog/ai-energy-management-alliance/",
 		"source": "NVIDIA",
 		"date": "2026-09-16T13:00:33.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 发布 Vera Rubin Nvl72 提升 AI agent 效率",
-		"url": "https://blogs.nvidia.com/blog/vera-rubin-nvl72-efficiency-ai-agents/",
-		"source": "NVIDIA",
-		"date": "2026-09-15T23:52:27.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 发布基于 OpenUSD 的数字孪生技术赋能工业物理 AI",
-		"url": "https://blogs.nvidia.com/blog/openusd-digital-twins-industrial-physical-ai/",
-		"source": "NVIDIA",
-		"date": "2026-09-15T20:22:07.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 探讨从兆瓦到 token 的 AI 工厂效率优化",
-		"url": "https://blogs.nvidia.com/blog/from-megawatts-to-tokens-how-nvidia-maximizes-ai-factory-production/",
-		"source": "NVIDIA",
-		"date": "2026-09-15T16:55:59.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 发布 Alpamayo 2 Super 开源模型",
-		"url": "https://blogs.nvidia.com/blog/alpamayo-2-super-open-model-now-available/",
-		"source": "NVIDIA",
-		"date": "2026-09-15T13:20:11.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 与儿童医院开源 AI 心脏护理项目",
-		"url": "https://blogs.nvidia.com/blog/childrens-hospital-open-source-ai-cardiac-care/",
-		"source": "NVIDIA",
-		"date": "2026-09-15T09:00:42.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 与索尼合作推出 AI DGX SuperPod",
-		"url": "https://blogs.nvidia.com/blog/sony-ai-dgx-superpod/",
-		"source": "NVIDIA",
-		"date": "2026-09-15T06:48:49.000Z",
 		"group": "labs"
 	}
 ]
