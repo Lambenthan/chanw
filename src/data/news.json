@@ -2819,19 +2819,5 @@
 		"source": "NVIDIA",
 		"date": "2026-09-16T18:57:45.000Z",
 		"group": "labs"
-	},
-	{
-		"title": "OpenAI 发布优先级原则与第三方评估方案",
-		"url": "https://openai.com/index/priorities-principles-third-party-assessments/",
-		"source": "OpenAI",
-		"date": "2026-09-16T17:00:00.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 成立 AI 能源管理联盟",
-		"url": "https://blogs.nvidia.com/blog/ai-energy-management-alliance/",
-		"source": "NVIDIA",
-		"date": "2026-09-16T13:00:33.000Z",
-		"group": "labs"
 	}
 ]
