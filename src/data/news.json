@@ -3,7 +3,7 @@
 		"title": "Anthropic 发布模型硬件标准 MHS 研究预览",
 		"url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
 		"source": "Anthropic News",
-		"date": "2026-12-14T23:39:09.531Z",
+		"date": "2026-12-15T22:40:33.548Z",
 		"group": "labs"
 	},
 	{
@@ -172,6 +172,13 @@
 		"url": "https://www.anthropic.com/news/canadian-ai-research",
 		"source": "Anthropic News",
 		"date": "2026-12-01T19:44:04.863Z",
+		"group": "labs"
+	},
+	{
+		"title": "Anthropic 推出网络安全验证计划",
+		"url": "https://www.anthropic.com/news/cyber-verification-program",
+		"source": "Anthropic News",
+		"date": "2026-12-01T19:43:29.119Z",
 		"group": "labs"
 	},
 	{
@@ -1694,13 +1701,6 @@
 		"group": "labs"
 	},
 	{
-		"title": "DeepMind 发布 Gemini 4 Argon",
-		"url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
-		"source": "DeepMind",
-		"date": "2026-10-13T00:00:00.000Z",
-		"group": "labs"
-	},
-	{
 		"title": "Anthropic 发表潜藏 agent 安全检测研究",
 		"url": "https://www.anthropic.com/research/probes-catch-sleeper-agents",
 		"source": "Anthropic Research",
@@ -2135,20 +2135,6 @@
 		"group": "labs"
 	},
 	{
-		"title": "DeepMind 发布 EmbeddingGemma 2 多模态嵌入模型",
-		"url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
-		"source": "DeepMind",
-		"date": "2026-10-06T00:00:00.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "Anthropic 推出网络安全验证计划",
-		"url": "https://www.anthropic.com/news/cyber-verification-program",
-		"source": "Anthropic News",
-		"date": "2026-10-06T00:00:00.000Z",
-		"group": "labs"
-	},
-	{
 		"title": "NVIDIA 发布 DGX Spark 64GB 本地 AI 设备",
 		"url": "https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/",
 		"source": "NVIDIA",
@@ -2188,13 +2174,6 @@
 		"url": "https://www.anthropic.com/news/position-open-weights-models",
 		"source": "Anthropic News",
 		"date": "2026-09-30T04:11:13.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "DeepMind 发布 Gemini 4 Argon 前沿模型",
-		"url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
-		"source": "DeepMind",
-		"date": "2026-09-30T00:00:00.000Z",
 		"group": "labs"
 	},
 	{
@@ -2692,132 +2671,6 @@
 		"url": "https://blogs.nvidia.com/blog/vera-rubin-nvl72-mlperf-inference/",
 		"source": "NVIDIA",
 		"date": "2026-09-18T20:12:59.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 在 GTC 2025 介绍主权 AI 计划",
-		"url": "https://blogs.nvidia.com/blog/sovereign-ai-gtc-2025/",
-		"source": "NVIDIA",
-		"date": "2026-09-17T02:31:24.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 发布 UK AI Vision 计划",
-		"url": "https://blogs.nvidia.com/blog/uk-ai-vision/",
-		"source": "NVIDIA",
-		"date": "2026-09-17T02:31:01.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 推出 Sovereign AI Agents Factories 方案",
-		"url": "https://blogs.nvidia.com/blog/sovereign-ai-agents-factories/",
-		"source": "NVIDIA",
-		"date": "2026-09-17T02:30:27.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 公布德国 AI 工厂计划",
-		"url": "https://blogs.nvidia.com/blog/germany-ai-factories/",
-		"source": "NVIDIA",
-		"date": "2026-09-17T02:30:12.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 与欧洲广播联盟合作推进主权 AI",
-		"url": "https://blogs.nvidia.com/blog/european-broadcasting-union-sovereign-ai/",
-		"source": "NVIDIA",
-		"date": "2026-09-17T02:29:57.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 与德国电信共建主权 AI 基础设施",
-		"url": "https://blogs.nvidia.com/blog/nvidia-deutsche-telekom-germany-sovereign-ai/",
-		"source": "NVIDIA",
-		"date": "2026-09-17T02:29:39.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 与英国伙伴生态系统推出 AI Makers 计划",
-		"url": "https://blogs.nvidia.com/blog/uk-partner-ecosystem-ai-makers/",
-		"source": "NVIDIA",
-		"date": "2026-09-17T02:28:49.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 举办 AI Day Tokyo 开发者活动",
-		"url": "https://blogs.nvidia.com/blog/ai-day-tokyo/",
-		"source": "NVIDIA",
-		"date": "2026-09-17T02:27:43.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 与 Oracle 在阿布扎比加速主权 AI 建设",
-		"url": "https://blogs.nvidia.com/blog/oracle-nvidia-accelerate-sovereign-ai-abu-dhabi/",
-		"source": "NVIDIA",
-		"date": "2026-09-17T02:27:29.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 在悉尼举办 AI Day 活动",
-		"url": "https://blogs.nvidia.com/blog/ai-day-sydney/",
-		"source": "NVIDIA",
-		"date": "2026-09-17T02:27:13.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 在韩国举办 AI APEC CEO 峰会",
-		"url": "https://blogs.nvidia.com/blog/korea-ai-apec-ceo-summit/",
-		"source": "NVIDIA",
-		"date": "2026-09-17T02:26:23.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 在德国启动工业 AI 云服务",
-		"url": "https://blogs.nvidia.com/blog/germany-industrial-ai-cloud-launch/",
-		"source": "NVIDIA",
-		"date": "2026-09-17T02:26:07.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 在首尔举办 Ai Day 活动",
-		"url": "https://blogs.nvidia.com/blog/ai-day-seoul/",
-		"source": "NVIDIA",
-		"date": "2026-09-17T02:25:54.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 在圣保罗举办 AI Day 活动",
-		"url": "https://blogs.nvidia.com/blog/ai-day-sao-paulo/",
-		"source": "NVIDIA",
-		"date": "2026-09-17T02:25:22.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 与 LG 集团合作建设 AI 工厂",
-		"url": "https://blogs.nvidia.com/blog/nvidia-and-lg-group-ai-factory/",
-		"source": "NVIDIA",
-		"date": "2026-09-17T02:23:36.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 更新英国主权 AI 进展",
-		"url": "https://blogs.nvidia.com/blog/uk-sovereign-ai-advancements/",
-		"source": "NVIDIA",
-		"date": "2026-09-17T02:22:55.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 在 IAA Mobility 展示 AI 定义汽车",
-		"url": "https://blogs.nvidia.com/blog/iaa-mobility-ai-defined-vehicles/",
-		"source": "NVIDIA",
-		"date": "2026-09-16T22:43:11.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 在 AI 基础设施峰会上发布 Vera Rubin 架构与 DSX 能效方案",
-		"url": "https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories/",
-		"source": "NVIDIA",
-		"date": "2026-09-16T18:57:45.000Z",
 		"group": "labs"
 	}
 ]
