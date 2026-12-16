@@ -3,7 +3,7 @@
 		"title": "Anthropic 发布模型硬件标准 MHS 研究预览",
 		"url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
 		"source": "Anthropic News",
-		"date": "2026-12-15T22:40:33.548Z",
+		"date": "2026-12-16T15:59:16.417Z",
 		"group": "labs"
 	},
 	{
@@ -1684,20 +1684,6 @@
 		"url": "https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training",
 		"source": "Anthropic Research",
 		"date": "2026-10-13T17:54:40.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "DeepMind 发布 Gemini 4 Argon 并强调安全责任",
-		"url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
-		"source": "DeepMind",
-		"date": "2026-10-13T00:00:00.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "DeepMind 发布 Gemini 4 Argon 机器人模型",
-		"url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
-		"source": "DeepMind",
-		"date": "2026-10-13T00:00:00.000Z",
 		"group": "labs"
 	},
 	{
