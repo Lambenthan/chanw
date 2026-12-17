@@ -2651,12 +2651,5 @@
 		"source": "NVIDIA",
 		"date": "2026-09-21T16:06:14.000Z",
 		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 发布 Vera Rubin NVL72 MLPerf 推理基准测试结果",
-		"url": "https://blogs.nvidia.com/blog/vera-rubin-nvl72-mlperf-inference/",
-		"source": "NVIDIA",
-		"date": "2026-09-18T20:12:59.000Z",
-		"group": "labs"
 	}
 ]
