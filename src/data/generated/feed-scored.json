@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T17:07:33.787Z",
+  "fetchedAt": "2026-12-18T21:26:41.093Z",
   "items": [
     {
       "source": "openai",
@@ -3656,6 +3656,48 @@
       "cn": "OpenAI 发布一项强化学习训练技术，通过在网络参数层面注入噪声来替代传统的动作空间探索策略。该方法在 MuJoCo 等连续控制任务中显著提升了样本效率和最终性能，尤其在高维动作空间下表现优于高斯噪声或 epsilon-greedy探索噪声。论文提供了理论分析和开源实现，为深度强化学习的探索机制提供了新思路。"
     },
     {
+      "source": "google-ai",
+      "sourceName": "Google AI",
+      "id": "07f9117cafd80241",
+      "title": "Google 发布 Gemini 模型系列更新",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
+      "summary": "",
+      "category": "大模型",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "discoveredAt": "2026-05-17T19:12:01.330Z",
+      "originalTitle": "Gemini Models",
+      "score": 5,
+      "cn": "Google 发布 Gemini 系列模型最新版本，在推理、多模态理解与代码生成等核心能力上实现显著提升。新模型采用优化后的训练架构，上下文窗口进一步扩展，支持更复杂的任务分解与长分析。此次更新为构建更智能的 AI 应用提供了更强的基础模型。"
+    },
+    {
+      "source": "google-ai",
+      "sourceName": "Google AI",
+      "id": "dc6c9bad0b3ee68b",
+      "title": "Google AI 推出 Gemini Notebook",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/",
+      "summary": "",
+      "category": "知识库",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "discoveredAt": "2026-07-17T01:49:56.925Z",
+      "originalTitle": "Gemini Notebook",
+      "score": 3,
+      "cn": "Google AI 发布 Gemini Notebook，一款面向个人知识管理的 AI 笔记工具。它利用 Gemini 模型的能力，帮助用户整理、检索和生成笔记内容，将信息收集与智能分析融为一体。Gemini Notebook 旨在提升学习与工作效率，让用户更专注于思考而非记录本身。"
+    },
+    {
+      "source": "google-ai",
+      "sourceName": "Google AI",
+      "id": "22eda1fc3532e72e",
+      "title": "Google AI 发布健康领域公告",
+      "url": "https://blog.google/innovation-and-ai/technology/health/",
+      "summary": "",
+      "category": "其他",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "discoveredAt": "2026-05-17T15:40:00.238Z",
+      "originalTitle": "Health",
+      "score": 1,
+      "cn": "Google AI 在健康领域发布了一项公告，内容涉及技术创新与人工智能在医疗中的应用。该公告可能涵盖新的研究进展或产品更新，旨在推动健康科技的发展。具体细节尚未披露，但体现了 Google 在 AI 与健康交叉领域的持续投入。"
+    },
+    {
       "source": "openai",
       "sourceName": "OpenAI",
       "id": "ebd61e87c6167c31",
@@ -4076,20 +4118,6 @@
       "cn": "Google 推出 DataGemma AI 大模型，面向数据密集型任务，结合 Gemma 系列技术，旨在提升数据分析和自动化效率。"
     },
     {
-      "source": "google-ai",
-      "sourceName": "Google AI",
-      "id": "dc6c9bad0b3ee68b",
-      "title": "Google AI 推出 Gemini Notebook",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/",
-      "summary": "",
-      "category": "知识库",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "discoveredAt": "2026-07-17T01:49:56.925Z",
-      "originalTitle": "Gemini Notebook",
-      "score": 3,
-      "cn": "Google AI 发布 Gemini Notebook，一款面向个人知识管理的 AI 笔记工具。它利用 Gemini 模型的能力，帮助用户整理、检索和生成笔记内容，将信息收集与智能分析融为一体。Gemini Notebook 旨在提升学习与工作效率，让用户更专注于思考而非记录本身。"
-    },
-    {
       "source": "openai",
       "sourceName": "OpenAI",
       "id": "fb672c6ba5e6f959",
@@ -4330,20 +4358,6 @@
     {
       "source": "google-ai",
       "sourceName": "Google AI",
-      "id": "07f9117cafd80241",
-      "title": "Google 发布 Gemini 模型系列更新",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
-      "summary": "",
-      "category": "大模型",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "discoveredAt": "2026-05-17T19:12:01.330Z",
-      "originalTitle": "Gemini Models",
-      "score": 5,
-      "cn": "Google 发布 Gemini 系列模型最新版本，在推理、多模态理解与代码生成等核心能力上实现显著提升。新模型采用优化后的训练架构，上下文窗口进一步扩展，支持更复杂的任务分解与长分析。此次更新为构建更智能的 AI 应用提供了更强的基础模型。"
-    },
-    {
-      "source": "google-ai",
-      "sourceName": "Google AI",
       "id": "65a6e073008f0bb3",
       "title": "Google AI 发布开发者工具更新",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/",
@@ -4396,20 +4410,6 @@
       "originalTitle": "Google Labs",
       "score": 1,
       "cn": "Google Labs 在博客中发布了平台更新，介绍了其在 AI 早期实验与研究项目上的最新进展。此次更新汇总了实验室项目的新能力，包括创意工具、协作功能以及对开发者更开放的一系列接口调整，旨在降低用户探索生成式 AI 的入门门槛。"
-    },
-    {
-      "source": "google-ai",
-      "sourceName": "Google AI",
-      "id": "22eda1fc3532e72e",
-      "title": "Google AI 发布健康领域公告",
-      "url": "https://blog.google/innovation-and-ai/technology/health/",
-      "summary": "",
-      "category": "其他",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "discoveredAt": "2026-05-17T15:40:00.238Z",
-      "originalTitle": "Health",
-      "score": 1,
-      "cn": "Google AI 在健康领域发布了一项公告，内容涉及技术创新与人工智能在医疗中的应用。该公告可能涵盖新的研究进展或产品更新，旨在推动健康科技的发展。具体细节尚未披露，但体现了 Google 在 AI 与健康交叉领域的持续投入。"
     },
     {
       "source": "google-ai",
