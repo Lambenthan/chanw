@@ -1,5 +1,12 @@
 [
 	{
+		"title": "NVIDIA 发布面向开发者的 AI Agent 仿真前沿平台",
+		"url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+		"source": "NVIDIA",
+		"date": "2026-12-17T17:04:25.000Z",
+		"group": "labs"
+	},
+	{
 		"title": "Anthropic 发布模型硬件标准 MHS 研究预览",
 		"url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
 		"source": "Anthropic News",
@@ -39,13 +46,6 @@
 		"url": "https://blogs.nvidia.com/blog/ai-decoded-siggraph-chat-rtx-update/",
 		"source": "NVIDIA",
 		"date": "2026-12-14T19:36:00.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 发布面向开发者的 AI Agent 仿真前沿平台",
-		"url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-		"source": "NVIDIA",
-		"date": "2026-12-10T17:00:35.000Z",
 		"group": "labs"
 	},
 	{
